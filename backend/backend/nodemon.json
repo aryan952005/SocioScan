@@ -1,0 +1,5 @@
+{
+  "signal": "SIGTERM",
+  "delay": "1500",
+  "ignore": ["seedUsers.js", "seedPosts.js", "node_modules"]
+}

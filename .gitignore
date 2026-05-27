@@ -1,0 +1,17 @@
+# macOS System files
+.DS_Store
+**/.DS_Store
+
+# Local env files
+.env
+**/.env
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+**/dist/
+build/
+**/build/
